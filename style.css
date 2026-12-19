@@ -1,0 +1,23 @@
+/* Small custom styles; Bootstrap handles most of the layout. */
+:root { 
+  --agri-green: #198754;
+  --agri-light: #f1f8e9; 
+}
+body { color: #26332b; }
+.hero {
+  min-height: 520px;
+  background: linear-gradient(90deg, rgba(0,45,20,.78), rgba(0,45,20,.15)),
+  url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+.card-img-top { 
+  height: 210px; 
+  object-fit: cover; 
+}
+.section-title { 
+  color: var(--agri-green); 
+  font-weight: 700; 
+}
+.bg-light-green { 
+  background-color: var(--agri-light); 
+}
+footer { margin-top: 0; }
